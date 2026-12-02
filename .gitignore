@@ -1,0 +1,24 @@
+# Arquivo gerado pelo create.py (pode chegar a vários GB)
+measurements.txt
+
+# Binários do Go
+*.exe
+*.exe~
+*.test
+*.out
+1brc
+
+# Profiling
+*.prof
+*.pprof
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
